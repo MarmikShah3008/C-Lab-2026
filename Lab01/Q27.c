@@ -9,7 +9,7 @@ int main(){
     if( a <= 1)
     printf("The number is not prime\n");
 
-    else
+    else 
     {
         for(int i = 2; i <= sqrt(a); i++)
         {
